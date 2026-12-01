@@ -1,5 +1,6 @@
 ---
 title: "Custom Badge Supplier USA | Enamel Pin & Metal Badge Wholesale | MOQ"
+seo_title: "Custom Badge Supplier USA | Enamel Pin Wholesale"
 description: "Wholesale custom badges for US buyers from a China factory — soft & hard enamel pins, die-struck metal badges, challenge coins. Prop 65 & CPSIA compliant, Amazon FBA delivery, MOQ from 100 pcs, DDP shipping to the USA."
 slug: "custom-badge-supplier-usa"
 layout: "supplier-page"

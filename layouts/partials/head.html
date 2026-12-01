@@ -71,7 +71,8 @@
 {{ if eq .Kind "404" }}{{ $robots = "noindex, follow" }}{{ end }}
 
 {{/* Title: optimize for homepage */}}
-{{ $pageTitle := .Title }}
+{{/* 2026-12-01 T4: seo_title lets a page shorten <title> without touching .Title (which renders the H1). */}}
+{{ $pageTitle := .Params.seo_title | default .Title }}
 {{ if .IsHome }}
   {{ $pageTitle = $site.Params.homeTitle | default $site.Title }}
 {{ end }}

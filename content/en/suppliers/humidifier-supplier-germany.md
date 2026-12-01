@@ -1,5 +1,6 @@
 ---
 title: "Humidifier Supplier Germany | CE Certified Wholesale from China | MOQ"
+seo_title: "Humidifier Supplier Germany | CE Certified Wholesale"
 description: "Wholesale humidifiers and aroma-diffuser humidifiers for German buyers from a China factory — CE, RoHS, REACH & LUCID packaging data, Type F (Schuko) 230V models, MOQ from 100 pcs, DDP to Germany. OEM/ODM welcome."
 slug: "humidifier-supplier-germany"
 layout: "supplier-page"

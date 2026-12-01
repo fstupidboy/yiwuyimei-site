@@ -1,5 +1,6 @@
 ---
 title: "Custom Badge Supplier Korea | Wholesale Enamel Pins & Coins from China | MOQ"
+seo_title: "Custom Badge Supplier Korea | Enamel Pins & Coins Wholesale"
 description: "Custom metal badges, enamel pins and medals wholesale for Korean buyers from a China factory — K-brand quality finishes, MOQ from 500 pcs, DDP shipping to Korea. OEM/ODM welcome."
 slug: "custom-badge-supplier-korea"
 layout: "supplier-page"

@@ -1,5 +1,6 @@
 ---
 title: "65W Charger Supplier USA | FCC Compliant GaN Wall Chargers from China | MOQ"
+seo_title: "65W Charger Supplier USA | FCC Compliant GaN Wall Chargers"
 description: "Wholesale 65W GaN wall chargers for US buyers from a China factory — FCC Part 15 & RoHS documentation, Type A/B 120V plug options, USB-C PD fast charging, MOQ from 200 pcs, DDP shipping to the USA. OEM/ODM welcome."
 slug: "65w-charger-supplier-usa"
 layout: "supplier-page"

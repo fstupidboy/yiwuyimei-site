@@ -1,5 +1,6 @@
 ---
 title: "Portable Fan Supplier USA | Bulk Orders from China Factory | MOQ"
+seo_title: "Portable Fan Supplier USA | Bulk Orders from China Factory"
 description: "Wholesale portable fans from a China factory for US buyers — FCC & RoHS compliant, 2000mAh+ battery models, MOQ from 100 pcs, DDP shipping to the USA. OEM/ODM private label welcome."
 slug: "portable-fan-supplier-usa"
 layout: "supplier-page"

@@ -1,5 +1,6 @@
 ---
 title: "Monitor Light Bar Supplier USA | Screen Light Wholesale | MOQ"
+seo_title: "Monitor Light Bar Supplier USA | Screen Light Wholesale"
 description: "Wholesale monitor light bars for US buyers from a China factory — USB screen lamps for office, gaming & creative desks. FCC compliant, FBA delivery, MOQ from 100 pcs, DDP shipping to the USA. OEM/ODM welcome."
 slug: "monitor-lights-supplier-usa"
 layout: "supplier-page"

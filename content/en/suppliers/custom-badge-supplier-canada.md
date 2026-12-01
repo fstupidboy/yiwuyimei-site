@@ -1,5 +1,6 @@
 ---
 title: "Custom Badge Supplier Canada | Enamel Pin & Metal Badge Wholesale | MOQ"
+seo_title: "Custom Badge Supplier Canada | Enamel Pin Wholesale"
 description: "Wholesale custom badges for Canadian buyers from a China factory — soft & hard enamel pins, die-struck metal badges, challenge coins. Bilingual EN/FR packaging, Amazon CA delivery, MOQ from 100 pcs, DDP shipping to Canada."
 slug: "custom-badge-supplier-canada"
 layout: "supplier-page"

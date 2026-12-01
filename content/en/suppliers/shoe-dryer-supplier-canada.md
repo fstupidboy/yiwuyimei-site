@@ -1,5 +1,6 @@
 ---
 title: "Shoe Dryer Supplier Canada | Wholesale from China Factory | MOQ"
+seo_title: "Shoe Dryer Supplier Canada | Wholesale from China Factory"
 description: "Wholesale shoe dryers and boot dryers for Canadian buyers from a China factory — CSA-ready 120V models, winter-boot and work-boot dryers, MOQ from 200 pcs, DDP shipping to Canada. OEM/ODM private label welcome."
 slug: "shoe-dryer-supplier-canada"
 layout: "supplier-page"
