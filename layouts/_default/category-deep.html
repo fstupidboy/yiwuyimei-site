@@ -99,10 +99,11 @@
       <a class="cdp-chip" style="text-decoration: none;" href="{{ . | relLangURL }}">{{ T "cddep_res_guide" }}</a>
       {{ end }}
       {{ range .Params.suppliers }}
-      <a class="cdp-chip" style="text-decoration: none;" href="{{ .path | relLangURL }}">{{ .label }}</a>
+      {{/* Supplier pages exist in English only: relLangURL made /ko|ja/suppliers/* 404s. */}}
+      <a class="cdp-chip" style="text-decoration: none;" href="{{ printf "/en%s" .path }}">{{ .label }}</a>
       {{ end }}
       <a class="cdp-chip" style="text-decoration: none;" href="{{ "/custom-development/" | relLangURL }}">{{ T "cddep_res_custom" }}</a>
-      <a class="cdp-chip" style="text-decoration: none;" href="{{ "/suppliers/" | relLangURL }}">{{ T "cddep_res_suppliers" }}</a>
+      <a class="cdp-chip" style="text-decoration: none;" href="/en/suppliers/">{{ T "cddep_res_suppliers" }}</a>
       <a class="cdp-chip" style="text-decoration: none;" href="{{ "/contact/" | relLangURL }}">{{ T "cddep_res_contact" }}</a>
     </div>
   </div>
