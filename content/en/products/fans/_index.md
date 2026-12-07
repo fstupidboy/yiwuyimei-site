@@ -1,5 +1,6 @@
 ---
 title: "Portable Fans"
+seo_title: "Portable Fans Wholesale | Bulk OEM Supplier China"
 product_type: "portable fan"
 guide: "/buying-guide-fans/"
 banner: "/images/catalogue/fans-banner.webp"

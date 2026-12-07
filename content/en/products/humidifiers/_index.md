@@ -1,5 +1,6 @@
 ---
 title: "Humidifiers"
+seo_title: "Humidifiers Wholesale | Bulk OEM Supplier China"
 product_type: "humidifier"
 banner: "/images/catalogue/humidifiers-banner.webp"
 guide: "/buying-guide-humidifiers/"

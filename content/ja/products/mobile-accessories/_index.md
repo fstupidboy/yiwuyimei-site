@@ -1,5 +1,6 @@
 ---
 title: "モバイルアクセサリー"
+seo_title: "モバイルアクセサリー 卸売 | 充電器 OEM 製造元"
 product_type: "mobile accessory"
 guide: "/buying-guide-65w-chargers/"
 banner: "/images/catalogue/mobile-banner.webp"

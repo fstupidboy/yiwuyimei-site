@@ -1,5 +1,6 @@
 ---
 title: "맞춤 배지"
+seo_title: "맞춤 배지 도매 | 에나멜 핀 OEM 제조사"
 product_type: "badges"
 guide: "/buying-guide-custom-badges/"
 banner: "/images/catalogue/badges-banner.webp"

@@ -1,5 +1,6 @@
 ---
 title: "선물용품"
+seo_title: "선물용품 도매 | 홈 가젯 OEM 제조사"
 product_type: "홈 가젯"
 banner: "/images/catalogue/others-banner.webp"
 guide: "/buying-guide-mosquito-repellent/"

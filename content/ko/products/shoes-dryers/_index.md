@@ -1,5 +1,6 @@
 ---
 title: "신발 건조기"
+seo_title: "신발 건조기 도매 | 대량 구매 OEM 제조사"
 product_type: "신발 건조기"
 banner: "/images/catalogue/shoes-dryers-banner.webp"
 guide: "/buying-guide-shoe-dryers/"

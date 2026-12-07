@@ -1,5 +1,6 @@
 ---
 title: "Scent Diffusers"
+seo_title: "Scent Diffusers Wholesale | OEM Aroma Diffuser Supplier"
 product_type: "aroma diffuser"
 guide: "/buying-guide-aroma-diffusers/"
 banner: "/images/catalogue/scent-diffusers-banner.webp"

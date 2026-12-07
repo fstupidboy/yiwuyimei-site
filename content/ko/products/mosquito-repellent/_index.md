@@ -1,5 +1,6 @@
 ---
 title: "모기 퇴치기"
+seo_title: "모기 퇴치기 도매 | OEM 제조사 공장 직송"
 product_type: "mosquito repeller"
 banner: "/images/catalogue/mosquito-repellent-banner.webp"
 guide: "/buying-guide-mosquito-repellent/"

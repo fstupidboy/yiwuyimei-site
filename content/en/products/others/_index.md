@@ -1,5 +1,6 @@
 ---
 title: "Gift Items"
+seo_title: "Gift Items Wholesale | Promotional Gadgets OEM"
 product_type: "home gadget"
 banner: "/images/catalogue/others-banner.webp"
 guide: "/buying-guide-mosquito-repellent/"

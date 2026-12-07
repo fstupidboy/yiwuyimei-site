@@ -1,5 +1,6 @@
 ---
 title: "Monitor Lights"
+seo_title: "Monitor Lights Wholesale | OEM Screen Bar Supplier"
 product_type: "monitor light"
 banner: "/images/catalogue/light-banner.webp"
 guide: "/buying-guide-monitor-lights/"

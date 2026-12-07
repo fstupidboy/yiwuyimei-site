@@ -1,5 +1,6 @@
 ---
 title: "Custom Badges"
+seo_title: "Custom Badges Wholesale | OEM Enamel Pins Supplier"
 product_type: "badges"
 guide: "/buying-guide-custom-badges/"
 banner: "/images/catalogue/badges-banner.webp"

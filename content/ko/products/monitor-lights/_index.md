@@ -1,5 +1,6 @@
 ---
 title: "모니터 조명"
+seo_title: "모니터 조명 도매 | 대량 구매 OEM 제조사"
 product_type: "모니터 조명"
 banner: "/images/catalogue/light-banner.webp"
 guide: "/buying-guide-monitor-lights/"

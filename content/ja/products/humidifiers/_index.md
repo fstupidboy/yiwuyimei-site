@@ -1,5 +1,6 @@
 ---
 title: "加湿器"
+seo_title: "加湿器 卸売 | 大量注文 OEM 製造元"
 product_type: "加湿器"
 banner: "/images/catalogue/加湿器s-banner.webp"
 guide: "/buying-guide-humidifiers/"

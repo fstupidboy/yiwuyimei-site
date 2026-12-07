@@ -1,5 +1,6 @@
 ---
 title: "アロマディフューザー"
+seo_title: "アロマディフューザー 卸売 | OEM 製造元"
 product_type: "アロマディフューザー"
 guide: "/buying-guide-aroma-diffusers/"
 banner: "/images/catalogue/scent-diffusers-banner.webp"

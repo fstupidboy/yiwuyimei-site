@@ -1,5 +1,6 @@
 ---
 title: "휴식용 선풍기"
+seo_title: "휴대용 선풍기 도매 | 대량 구매 OEM 제조사"
 product_type: "portable fan"
 guide: "/buying-guide-fans/"
 banner: "/images/catalogue/fans-banner.webp"

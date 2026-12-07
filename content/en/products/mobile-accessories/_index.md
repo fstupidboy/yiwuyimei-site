@@ -1,5 +1,6 @@
 ---
 title: "Mobile Accessories"
+seo_title: "Mobile Accessories Wholesale | OEM Charger Supplier"
 product_type: "mobile accessory"
 guide: "/buying-guide-65w-chargers/"
 banner: "/images/catalogue/mobile-banner.webp"

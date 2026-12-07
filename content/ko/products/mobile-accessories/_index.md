@@ -1,5 +1,6 @@
 ---
 title: "모바일 액세서리"
+seo_title: "모바일 액세서리 도매 | 충전기 OEM 제조사"
 product_type: "mobile accessory"
 guide: "/buying-guide-65w-chargers/"
 banner: "/images/catalogue/mobile-banner.webp"

@@ -1,5 +1,6 @@
 ---
 title: "가습기"
+seo_title: "가습기 도매 | 대량 구매 OEM 제조사"
 product_type: "가습기"
 banner: "/images/catalogue/가습기s-banner.webp"
 guide: "/buying-guide-humidifiers/"

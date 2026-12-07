@@ -1,5 +1,6 @@
 ---
 title: "Shoe Dryers"
+seo_title: "Shoe Dryers Wholesale | Bulk OEM Supplier China"
 product_type: "shoe dryer"
 banner: "/images/catalogue/shoes-dryers-banner.webp"
 guide: "/buying-guide-shoe-dryers/"

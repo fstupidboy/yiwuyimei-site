@@ -1,5 +1,6 @@
 ---
 title: "カスタムバッジ"
+seo_title: "カスタムバッジ 卸売 | エナメルピン OEM 製造元"
 product_type: "badges"
 guide: "/buying-guide-custom-badges/"
 banner: "/images/catalogue/badges-banner.webp"

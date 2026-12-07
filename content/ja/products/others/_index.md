@@ -1,5 +1,6 @@
 ---
 title: "ギフト用品"
+seo_title: "ギフト用品 卸売 | 家電ガジェット OEM 製造元"
 product_type: "ホームガジェット"
 banner: "/images/catalogue/others-banner.webp"
 guide: "/buying-guide-mosquito-repellent/"
