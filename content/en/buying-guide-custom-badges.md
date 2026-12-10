@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "Custom Metal Badges Buying Guide"
 description: "How to order custom metal badges wholesale - materials, plating, attachment types, artwork files and MOQ explained by YiwuYimei, factory-direct."
 slug: "buying-guide-custom-badges"

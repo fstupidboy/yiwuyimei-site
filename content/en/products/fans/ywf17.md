@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "Portable Camping Fan YWF017"
 slug: "portable-camping-fan-ywf017"
 product_type: "portable fan"

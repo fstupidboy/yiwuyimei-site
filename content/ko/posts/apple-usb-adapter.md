@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-27'
 title: "Apple USB Adapter"
 date: 2025-03-31T20:00:00
 type: "post"

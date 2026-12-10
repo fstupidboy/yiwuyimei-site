@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "랜야드"
 slug: "랜야드s"
 product_type: "배지"

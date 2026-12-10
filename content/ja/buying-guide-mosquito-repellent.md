@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "蚊取り器 購入ガイド"
 description: "2in1蚊取りライトの卸購入方法 - 電撃vs UVモード、バッテリー仕様、USB-C充電、季節計画とMOQまで YiwuYimei が工場直販の観点で解説します。"
 slug: "buying-guide-mosquito-repellent"

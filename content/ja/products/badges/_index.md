@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "カスタムバッジ"
 seo_title: "カスタムバッジ 卸売 | エナメルピン OEM 製造元"
 product_type: "badges"

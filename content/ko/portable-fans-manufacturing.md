@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "휴대용 선풍기: 도매 제조 심층 가이드"
 description: "YiwuYimei의 도매 휴대용 선풍기 제조 - 자체 사출 성형, 모터 선정, 배터리 안전, OEM/ODM 맞춤 제작. 공장 직송 도매."
 slug: "portable-fans-manufacturing"

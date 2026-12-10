@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "ギフト用品"
 seo_title: "ギフト用品 卸売 | 家電ガジェット OEM 製造元"
 product_type: "ホームガジェット"

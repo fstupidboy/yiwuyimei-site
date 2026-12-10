@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "蚊取り器"
 seo_title: "蚊取り器 卸売 | OEM 製造元 工場直送"
 product_type: "mosquito repeller"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "シューズドライヤー"
 seo_title: "シューズドライヤー 卸売 | 大量注文 OEM 製造元"
 product_type: "シューズドライヤー"

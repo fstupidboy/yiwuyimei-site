@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "シューズドライヤー 購入ガイド"
 description: "シューズドライヤーの卸購入方法 - 120V/230V仕様、伸縮式とカプセル式、タイマーとオゾン機能、認証とMOQまで YiwuYimei が工場直販の観点で解説します。"
 slug: "buying-guide-shoe-dryers"

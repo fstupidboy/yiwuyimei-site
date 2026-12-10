@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "65W Charger Supplier UK | UKCA Certified GaN Wall Chargers from China | MOQ"
 seo_title: "65W Charger Supplier UK | UKCA Compliant GaN Wall Chargers"
 description: "Wholesale 65W GaN wall chargers for the UK from a China factory — UKCA & RoHS documents, Type G (BS 1363) plug options, 220-240V spec, MOQ from 200 pcs, DDP shipping to the UK. OEM/ODM welcome."

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "携帯扇風機"
 seo_title: "携帯扇風機 卸売 | 大量注文 OEM 製造元"
 product_type: "portable fan"

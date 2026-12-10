@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "Custom Coins"
 slug: "coins"
 product_type: "badges"

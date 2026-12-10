@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "코인"
 slug: "코인s"
 product_type: "배지"

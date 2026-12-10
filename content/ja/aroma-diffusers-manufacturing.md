@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "アロマディフューザー: 卸売製造の徹底解説"
 description: "YiwuYimeiの卸売アロマディフューザー製造 - 亜鉛合金車載ディフューザー、パッシブ・超音波方式、香料充填ライン、OEM/ODMプライベートブランド。工場直販。"
 slug: "aroma-diffusers-manufacturing"

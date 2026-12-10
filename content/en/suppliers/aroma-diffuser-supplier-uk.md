@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "Aroma Diffuser Supplier UK | UKCA Compliant Wholesale from China | MOQ"
 seo_title: "Aroma Diffuser Supplier UK | UKCA Certified Wholesale"
 description: "UKCA & CE compliant aroma diffusers wholesale from a China factory — ultrasonic, waterless and nebulizer models, MOQ from 100 pcs, DDP shipping to the UK. OEM/ODM private label welcome."

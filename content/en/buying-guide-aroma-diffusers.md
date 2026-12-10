@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "Aroma Diffusers Buying Guide"
 description: "How to choose aroma diffusers for wholesale - car clips, tabletop models, refill types, OEM customization and MOQ explained by YiwuYimei, factory-direct."
 slug: "buying-guide-aroma-diffusers"

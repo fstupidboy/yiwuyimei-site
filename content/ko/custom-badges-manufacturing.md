@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "맞춤 배지 & 에나멜 핀: 도매 제조 심층 가이드"
 description: "YiwuYimei의 맞춤 배지·에나멜 핀 제조 과정 - 아연합금 다이캐스팅, 자체 금형, 도금 및 QC. 100개부터 OEM/ODM, 공장 직송 도매."
 slug: "custom-badges-manufacturing"

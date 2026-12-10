@@ -142,3 +142,8 @@ ignoreLogs = ["warning-goldmark-raw-html"]
   changefreq = "weekly"
   priority = 0.5
   filename = "sitemap.xml"
+
+[frontmatter]
+  # date must never fall back to lastmod: 110 pages have no `date:` and would jump
+  # to the top of every ByDate list the moment lastmod gets a real value.
+  date = ["date"]

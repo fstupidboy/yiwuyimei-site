@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "アロマディフューザー 購入ガイド"
 description: "アロマディフューザーの卸売りの選び方 - 車載クリップ、卓上モデル、リフィル方式、OEMカスタマイズ、MOQまで YiwuYimei が工場直販目線で解説します。"
 slug: "buying-guide-aroma-diffusers"

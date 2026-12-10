@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "キャンプ用ポータブル扇風機 YWF017"
 slug: "ポータブル-camping-扇風機-ywf017"
 product_type: "扇風機"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "신발 건조기"
 seo_title: "신발 건조기 도매 | 대량 구매 OEM 제조사"
 product_type: "신발 건조기"

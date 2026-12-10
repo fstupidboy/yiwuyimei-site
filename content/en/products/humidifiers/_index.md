@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "Humidifiers"
 seo_title: "Humidifiers Wholesale | Bulk OEM Supplier China"
 product_type: "humidifier"

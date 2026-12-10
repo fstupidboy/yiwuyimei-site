@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "Monitor Light Bar Buying Guide"
 description: "How to buy monitor light bars wholesale — color temperature, CRI, USB power, touch dimming, eye-comfort certifications and MOQ explained by YiwuYimei, factory-direct."
 slug: "buying-guide-monitor-lights"

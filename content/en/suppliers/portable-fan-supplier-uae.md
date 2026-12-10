@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "Portable Fan Supplier UAE | Bulk Orders from China Factory | MOQ"
 seo_title: "Portable Fan Supplier UAE | Bulk Orders from China Factory"
 description: "Wholesale portable fans for the UAE and GCC market from a China factory — long-battery 2000mAh+ models for hot climates, CE/RoHS documents, G-type plug options, MOQ from 100 pcs, DDP to Dubai."

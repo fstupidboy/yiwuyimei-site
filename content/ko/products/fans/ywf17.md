@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "휴대용 캠핑 선풍기 YWF017"
 slug: "휴-대용-camping-선풍기-ywf017"
 product_type: "선풍기"

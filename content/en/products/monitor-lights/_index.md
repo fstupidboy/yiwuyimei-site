@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "Monitor Lights"
 seo_title: "Monitor Lights Wholesale | OEM Screen Bar Supplier"
 product_type: "monitor light"

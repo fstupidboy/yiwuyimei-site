@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "에나멜 핀"
 slug: "에나멀-핀s"
 product_type: "배지"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "가습기 구매 가이드"
 description: "가습기 도매 구매 방법 - 초음파식과 기화식, 탱크 용량, 분무량, 소음, 안전 인증 및 MOQ까지 YiwuYimei가 공장 직송 기준으로 설명합니다."
 slug: "buying-guide-humidifiers"

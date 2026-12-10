@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "모기 퇴치기 구매 가이드"
 description: "2-in-1 모기 퇴치 램프 도매 구매 방법 - 전기식 vs UV 포충 모드, 배터리 사양, USB-C 충전, 시즌 계획 및 MOQ까지 YiwuYimei가 공장 직송 기준으로 설명합니다."
 slug: "buying-guide-mosquito-repellent"

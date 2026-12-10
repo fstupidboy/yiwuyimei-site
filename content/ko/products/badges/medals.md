@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "메달"
 slug: "메달s"
 product_type: "배지"

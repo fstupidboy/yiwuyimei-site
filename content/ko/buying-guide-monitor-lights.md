@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "모니터 조명 구매 가이드"
 description: "모니터 라이트바 도매 구매 방법 - 색온도, CRI, USB 전원, 터치 조광, 눈 편안함 인증 및 MOQ까지 YiwuYimei가 공장 직송 기준으로 설명합니다."
 slug: "buying-guide-monitor-lights"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "キーホルダー"
 slug: "キーホルダー"
 product_type: "バッジ"

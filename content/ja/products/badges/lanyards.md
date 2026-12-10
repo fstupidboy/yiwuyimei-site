@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "ランヤード"
 slug: "ランヤードs"
 product_type: "バッジ"

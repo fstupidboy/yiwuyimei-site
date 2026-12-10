@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "カスタムバッジ&エナメルピン: 卸売製造の徹底解説"
 description: "YiwuYimeiのカスタムバッジ・エナメルピン製造プロセス - 亜鉛合金ダイカスト、自社金型、メッキと品質管理。100個からOEM/ODM、工場直販卸売。"
 slug: "custom-badges-manufacturing"

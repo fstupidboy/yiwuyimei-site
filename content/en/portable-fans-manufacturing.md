@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "Portable Fans: Wholesale Manufacturing Deep Dive"
 description: "How YiwuYimei manufactures wholesale portable fans - in-house injection molding, motor sourcing, battery safety and OEM/ODM customization. Factory-direct wholesale."
 slug: "portable-fans-manufacturing"

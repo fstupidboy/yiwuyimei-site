@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "コイン"
 slug: "コインs"
 product_type: "バッジ"

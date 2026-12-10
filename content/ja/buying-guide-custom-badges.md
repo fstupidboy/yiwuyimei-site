@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "カスタムメタルバッジ 購入ガイド"
 description: "カスタムメタルバッジの注文方法 - 素材、メッキ、取付方式、入稿データ、MOQまで YiwuYimei が工場直販目線で解説します。"
 slug: "buying-guide-custom-badges"

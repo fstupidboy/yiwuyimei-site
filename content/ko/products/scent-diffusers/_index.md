@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "아로마 디퓨저"
 seo_title: "아로마 디퓨저 도매 | OEM 제조사"
 product_type: "아로마 디퓨저"

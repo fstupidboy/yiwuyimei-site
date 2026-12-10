@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "ポータブル扇風機 購入ガイド"
 description: "ポータブル扇風機の卸売りの選び方 - バッテリー、風量、騒音、OEMカスタマイズ、MOQまで YiwuYimei が工場直販目線で解説します。"
 slug: "buying-guide-fans"

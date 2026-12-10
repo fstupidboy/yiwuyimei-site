@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "Portable Fan Supplier Netherlands | CE Certified Wholesale from China | MOQ"
 seo_title: "Portable Fan Supplier Netherlands | CE Certified Wholesale"
 description: "Wholesale portable fans for Dutch buyers from a China factory — CE, RoHS & REACH documents, Type C (Europlug) 230V models, USB desk fans for bol.com and Amazon.nl sellers, MOQ from 200 pcs, DDP to the Netherlands. OEM/ODM welcome."

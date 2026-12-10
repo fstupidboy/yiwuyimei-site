@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "Shoe Dryers"
 seo_title: "Shoe Dryers Wholesale | Bulk OEM Supplier China"
 product_type: "shoe dryer"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "Humidifier Buying Guide"
 description: "How to buy humidifiers wholesale — ultrasonic vs evaporative, tank capacity, mist output, noise, safety certifications and MOQ explained by YiwuYimei, factory-direct."
 slug: "buying-guide-humidifiers"

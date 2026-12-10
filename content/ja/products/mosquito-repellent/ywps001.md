@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "YWYM 蚊取り器 YWPS001"
 slug: "ywym-蚊取り器-ywps001"
 product_type: "mosquito repeller"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "65W 충전기 구매 가이드"
 description: "65W 벽걸이 충전기 도매 구매 방법 - 플러그 타입, 고속 충전 규격, 안전, 인증까지 YiwuYimei가 공장 직송 기준으로 설명합니다."
 slug: "buying-guide-65w-chargers"

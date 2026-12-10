@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "Aroma Diffuser Supplier USA | FCC Compliant Wholesale from China | MOQ"
 seo_title: "Aroma Diffuser Supplier USA | FCC Certified Wholesale"
 description: "Wholesale aroma diffusers for US buyers from a China factory — FCC & RoHS compliant 120V/USB models, Amazon FBA delivery, MOQ from 100 pcs, DDP shipping to the USA. OEM/ODM private label welcome."

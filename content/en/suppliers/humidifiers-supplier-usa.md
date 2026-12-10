@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "Humidifier Supplier USA | Wholesale Cool Mist Humidifiers | MOQ"
 seo_title: "Humidifier Supplier USA | Cool Mist Humidifiers Wholesale"
 description: "Wholesale humidifiers for US buyers from a China factory — ultrasonic cool mist models, FCC & UL compliant, 120V/USB options, Amazon FBA delivery, MOQ from 100 pcs, DDP shipping to the USA. OEM/ODM welcome."

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "아로마 디퓨저 구매 가이드"
 description: "아로마 디퓨저 도매 구매 방법 - 차량용 클립, 탁상형, 리필 방식, OEM 맞춤 제작, MOQ까지 YiwuYimei가 공장 직송 기준으로 설명합니다."
 slug: "buying-guide-aroma-diffusers"

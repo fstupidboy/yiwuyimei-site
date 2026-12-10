@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "Shoe Dryer Buying Guide"
 description: "How to buy electric shoe dryers wholesale — 120V/230V specs, extendable vs capsule models, timer and ozone options, certifications and MOQ explained by YiwuYimei, factory-direct."
 slug: "buying-guide-shoe-dryers"

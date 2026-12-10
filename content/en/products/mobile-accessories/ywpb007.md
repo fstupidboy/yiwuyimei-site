@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "Portable Power Bank YWPB007"
 slug: "potable-power-bank-ywpb007"
 product_type: "mobile accessory"

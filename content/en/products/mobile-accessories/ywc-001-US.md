@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "65W Wall Charger YW-C-001-US"
 slug: "65w-wall-charger-yw-c-001-us"
 product_type: "mobile accessory"

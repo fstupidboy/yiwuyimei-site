@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "65W 壁掛け充電器 YW-C-004-AU"
 slug: "65w-壁充電器-yw-c-004-au"
 product_type: "mobile accessory"

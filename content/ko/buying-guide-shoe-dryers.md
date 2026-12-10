@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "신발 건조기 구매 가이드"
 description: "신발 건조기 도매 구매 방법 - 120V/230V 규격, 확장형과 캡슐형, 타이머와 오존 옵션, 인증 및 MOQ까지 YiwuYimei가 공장 직송 기준으로 설명합니다."
 slug: "buying-guide-shoe-dryers"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "2-in-1 Mosquito Swatter & Lamp YWPS001"
 slug: "ywym-mosquito-repellent-ywps001"
 product_type: "mosquito repeller"

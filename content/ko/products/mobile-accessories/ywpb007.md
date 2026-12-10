@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "휴대용 보조배터리 YWPB007"
 slug: "potable-보조배터리-ywpb007"
 product_type: "mobile accessory"

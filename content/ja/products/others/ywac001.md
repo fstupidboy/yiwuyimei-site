@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "YWYM 衣類乾燥機 YWAC001"
 slug: "ywym-衣類乾燥機-ywac001"
 product_type: "ホームガジェット"

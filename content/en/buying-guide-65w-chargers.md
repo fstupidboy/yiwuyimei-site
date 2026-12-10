@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "65W Chargers Buying Guide"
 description: "How to choose 65W wall chargers for wholesale - plug types, fast-charging protocols, safety and certifications explained by YiwuYimei, factory-direct."
 slug: "buying-guide-65w-chargers"

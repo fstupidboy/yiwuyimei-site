@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "Custom Key Chain"
 slug: "key-chain"
 product_type: "badges"

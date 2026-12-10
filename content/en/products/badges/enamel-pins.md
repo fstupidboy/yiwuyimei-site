@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "Custom Enamel Pins"
 slug: "enamel-pins"
 product_type: "badges"

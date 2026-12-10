@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "Portable Fan Supplier Canada | Wholesale from China Factory | MOQ"
 seo_title: "Portable Fan Supplier Canada | Wholesale from China Factory"
 description: "Wholesale portable fans for Canadian buyers from a China factory — 2000mAh+ battery handheld and desk fans, FCC/CE documentation, 120V & USB charging options, MOQ from 100 pcs, DDP shipping to Canada. OEM/ODM welcome."

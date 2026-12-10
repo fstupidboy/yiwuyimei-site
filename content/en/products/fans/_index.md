@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "Portable Fans"
 seo_title: "Portable Fans Wholesale | Bulk OEM Supplier China"
 product_type: "portable fan"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "Custom Medals"
 slug: "medals"
 product_type: "badges"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "ポータブルモバイルバッテリー YWPB004"
 slug: "potable-モバイルバッテリー-ywpb004"
 product_type: "mobile accessory"

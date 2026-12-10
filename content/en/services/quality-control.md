@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-03-16'
 title: "Quality Control"
 description: "Experienced QC professionals ensuring high standards for global clients."
 ---

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "Custom Lanyards"
 slug: "lanyards"
 product_type: "badges"

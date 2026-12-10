@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "アロマディフューザー"
 seo_title: "アロマディフューザー 卸売 | OEM 製造元"
 product_type: "アロマディフューザー"

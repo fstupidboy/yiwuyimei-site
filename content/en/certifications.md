@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-10-12'
 title: "Certifications: CE, FCC, RoHS, UKCA, UN38.3"
 description: "YiwuYimei factory export certifications: CE, FCC, RoHS, UKCA, UN38.3, MSDS and more — certification matrix by product line, plus battery transport documentation for global wholesale shipping."
 slug: "certifications"

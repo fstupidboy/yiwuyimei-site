@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "키체인"
 slug: "키체인"
 product_type: "배지"

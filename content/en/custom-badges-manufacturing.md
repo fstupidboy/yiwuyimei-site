@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "Custom Badges & Enamel Pins: Wholesale Manufacturing Deep Dive"
 description: "How custom badges and enamel pins are made at YiwuYimei - zinc alloy die-casting, in-house tooling, plating and QC. OEM/ODM from 100 pcs, factory-direct wholesale."
 slug: "custom-badges-manufacturing"

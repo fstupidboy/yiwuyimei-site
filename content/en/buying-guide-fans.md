@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "Portable Fans Buying Guide"
 description: "How to choose portable fans for wholesale - battery, airflow, noise, OEM customization and MOQ explained by YiwuYimei, your factory-direct fan supplier."
 slug: "buying-guide-fans"

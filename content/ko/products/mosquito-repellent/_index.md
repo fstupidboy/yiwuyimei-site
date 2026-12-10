@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "모기 퇴치기"
 seo_title: "모기 퇴치기 도매 | OEM 제조사 공장 직송"
 product_type: "mosquito repeller"

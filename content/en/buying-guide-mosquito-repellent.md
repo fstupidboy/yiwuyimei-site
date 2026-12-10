@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "Mosquito Repellent Lamp Buying Guide"
 description: "How to buy 2-in-1 mosquito swatter lamps wholesale — electric vs UV zapper modes, battery specs, USB-C charging, seasonal planning and MOQ explained by YiwuYimei, factory-direct."
 slug: "buying-guide-mosquito-repellent"

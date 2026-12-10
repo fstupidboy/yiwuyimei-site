@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "YWYM 의류건조기 YWAC001"
 slug: "ywym-의류-건조기-ywac001"
 product_type: "홈 가젯"

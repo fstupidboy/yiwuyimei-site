@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "65W Wall Charger YW-C-004-AU"
 slug: "65w-wall-charger-yw-c-004-au"
 product_type: "mobile accessory"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "Clothes Dryer YWAC001"
 slug: "ywym-clothes-dryer-ywac001"
 product_type: "home gadget"

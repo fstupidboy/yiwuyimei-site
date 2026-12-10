@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "Aroma Diffusers: Wholesale Manufacturing Deep Dive"
 description: "How YiwuYimei builds wholesale aroma diffusers - zinc alloy car diffusers, passive and ultrasonic systems, fragrance filling, OEM/ODM private label. Factory-direct."
 slug: "aroma-diffusers-manufacturing"

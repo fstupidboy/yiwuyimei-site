@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "Custom Badge Supplier Germany | Enamel Pin & Metal Badge Wholesale | MOQ"
 seo_title: "Custom Badge Supplier Germany | Enamel Pin Wholesale"
 description: "Custom enamel pins and metal badges for German buyers from a China factory — REACH & nickel-safe plating test reports, event-pin and Vereinsabzeichen runs, MOQ from 500 pcs, DDP to Germany. OEM/ODM welcome."

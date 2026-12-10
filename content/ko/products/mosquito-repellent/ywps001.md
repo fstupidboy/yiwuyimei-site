@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "YWYM 모기퇴치기 YWPS001"
 slug: "ywym-모기-퇴치기-ywps001"
 product_type: "mosquito repeller"

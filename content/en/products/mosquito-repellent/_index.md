@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "Mosquito Repellent Lamps"
 seo_title: "Mosquito Repellent Lamps Wholesale | OEM Supplier"
 product_type: "mosquito repeller"

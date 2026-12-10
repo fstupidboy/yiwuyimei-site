@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-07'
 title: "Mobile Accessories"
 seo_title: "Mobile Accessories Wholesale | OEM Charger Supplier"
 product_type: "mobile accessory"

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-31'
 title: "65W Wall Charger YW-C-005-IN"
 slug: "65w-wall-charger-yw-c-005-in"
 product_type: "mobile accessory"

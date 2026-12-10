@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "65W充電器 購入ガイド"
 description: "65W壁掛け充電器の卸売りの選び方 - プラグタイプ、急速充電規格、安全、認証まで YiwuYimei が工場直販目線で解説します。"
 slug: "buying-guide-65w-chargers"

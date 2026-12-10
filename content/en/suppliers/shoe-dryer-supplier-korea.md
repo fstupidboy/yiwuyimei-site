@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-12-01'
 title: "Shoe Dryer Supplier Korea | KC Compliant Wholesale from China | MOQ"
 seo_title: "Shoe Dryer Supplier Korea | KC Certified Wholesale"
 description: "Wholesale shoe dryers for South Korea from a China factory — KC (전기용품) compliant 220V models, winter season planning, MOQ from 200 pcs, DDP shipping to Korea. OEM/ODM private label welcome."

@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "モニターライト 購入ガイド"
 description: "モニターライトの卸購入方法 - 色温度、CRI、USB給電、タッチ調光、目の快適性認証、MOQまで YiwuYimei が工場直販の観点で解説します。"
 slug: "buying-guide-monitor-lights"

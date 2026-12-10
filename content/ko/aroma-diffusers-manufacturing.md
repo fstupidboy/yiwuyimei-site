@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "아로마 디퓨저: 도매 제조 심층 가이드"
 description: "YiwuYimei의 도매 아로마 디퓨저 제조 - 아연합금 차량용 디퓨저, 패시브·초음파 방식, 향료 충전 라인, OEM/ODM 사설 브랜드. 공장 직송."
 slug: "aroma-diffusers-manufacturing"

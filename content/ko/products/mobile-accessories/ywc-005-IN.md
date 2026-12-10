@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "65W 벽걸이 충전기 YW-C-005-IN"
 slug: "65w-벽-충전기-yw-c-005-in"
 product_type: "mobile accessory"

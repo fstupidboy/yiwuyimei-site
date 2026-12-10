@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "휴대용 선풍기 구매 가이드"
 description: "휴대용 선풍기 도매 구매 방법 - 배터리, 바람 세기, 소음, OEM 맞춤 제작, MOQ까지 YiwuYimei가 공장 직송 기준으로 설명합니다."
 slug: "buying-guide-fans"

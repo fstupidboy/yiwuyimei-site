@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-08-24'
 title: "맞춤 메탈 배지 구매 가이드"
 description: "맞춤 메탈 배지 주문 방법 - 소재, 도금, 부착 방식, 작업 파일, MOQ까지 YiwuYimei가 공장 직송 기준으로 설명합니다."
 slug: "buying-guide-custom-badges"

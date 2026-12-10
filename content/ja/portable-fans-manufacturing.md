@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-10'
 title: "携帯扇風機: 卸売製造の徹底解説"
 description: "YiwuYimeiの卸売携帯扇風機の製造 - 自社射出成形、モーター選定、バッテリー安全、OEM/ODMカスタマイズ。工場直販卸売。"
 slug: "portable-fans-manufacturing"

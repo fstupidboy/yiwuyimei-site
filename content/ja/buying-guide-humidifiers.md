@@ -1,4 +1,5 @@
 ---
+lastmod: '2026-09-03'
 title: "加湿器 購入ガイド"
 description: "加湿器の卸購入方法 - 超音波式と気化式、タンク容量、ミスト量、騒音、安全認証とMOQまで YiwuYimei が工場直販の観点で解説します。"
 slug: "buying-guide-humidifiers"
