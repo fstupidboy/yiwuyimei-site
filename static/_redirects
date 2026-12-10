@@ -121,3 +121,32 @@
 /en/products/65w-sein%C3%A4laturi-yw-c-005-in/ /en/products/65w-wall-charger-yw-c-005-in/ 301
 /en/products/65w-sein%c3%a4laturi-yw-c-005-in /en/products/65w-wall-charger-yw-c-005-in/ 301
 /en/products/65w-sein%c3%a4laturi-yw-c-005-in/ /en/products/65w-wall-charger-yw-c-005-in/ 301
+
+# 2026-12-10: 30d landing-path sweep (200 url_paths from umami, curl per path). The rules below are
+# the only 404 landing paths that still carried session hits (aroma yws-182 = 3, badge-ywb003/007 = 2
+# each, wandladegerät / caricabatterie / chargeur / luchtaire = 1-2 each, ja/ko /suppliers/* = 1 each).
+# Every target was re-verified HTTP 200; /ja|ko/suppliers/ itself is 404, so the wildcards shadow nothing.
+/en/en/products/aroma-diffuser-yws-182/ /en/products/aroma-diffuser-yws-182/ 301
+/en/en/products/aroma-diffuser-yws-182 /en/products/aroma-diffuser-yws-182/ 301
+/en/products/badge-ywb003/ /en/products/custom-metal-badge-ywb-003/ 301
+/en/products/badge-ywb003 /en/products/custom-metal-badge-ywb-003/ 301
+/en/products/badge-ywb007/ /en/products/custom-metal-badge-ywb-007/ 301
+/en/products/badge-ywb007 /en/products/custom-metal-badge-ywb-007/ 301
+/en/products/caricabatterie-da-parete-65w-yw-c-004-au/ /en/products/65w-wall-charger-yw-c-004-au/ 301
+/en/products/caricabatterie-da-parete-65w-yw-c-004-au /en/products/65w-wall-charger-yw-c-004-au/ 301
+/en/products/caricabatterie-da-parete-65w-yw-c-003-uk/ /en/products/65w-wall-charger-yw-c-003-uk/ 301
+/en/products/caricabatterie-da-parete-65w-yw-c-003-uk /en/products/65w-wall-charger-yw-c-003-uk/ 301
+/en/products/chargeur-mural-65w-yw-c-004-au/ /en/products/65w-wall-charger-yw-c-004-au/ 301
+/en/products/chargeur-mural-65w-yw-c-004-au /en/products/65w-wall-charger-yw-c-004-au/ 301
+/en/products/chargeur-mural-65w-yw-c-001-us/ /en/products/65w-wall-charger-yw-c-001-us/ 301
+/en/products/chargeur-mural-65w-yw-c-001-us /en/products/65w-wall-charger-yw-c-001-us/ 301
+/en/products/luchtaire-balla-65w-yw-c-005-in/ /en/products/65w-wall-charger-yw-c-005-in/ 301
+/en/products/luchtaire-balla-65w-yw-c-005-in /en/products/65w-wall-charger-yw-c-005-in/ 301
+/en/products/65w-wandladegerät-yw-c-005-in/ /en/products/65w-wall-charger-yw-c-005-in/ 301
+/en/products/65w-wandladegerät-yw-c-005-in /en/products/65w-wall-charger-yw-c-005-in/ 301
+/en/products/65w-wandladeger%C3%A4t-yw-c-005-in/ /en/products/65w-wall-charger-yw-c-005-in/ 301
+/en/products/65w-wandladeger%C3%A4t-yw-c-005-in /en/products/65w-wall-charger-yw-c-005-in/ 301
+/en/products/65w-wandladeger%c3%a4t-yw-c-005-in/ /en/products/65w-wall-charger-yw-c-005-in/ 301
+/en/products/65w-wandladeger%c3%a4t-yw-c-005-in /en/products/65w-wall-charger-yw-c-005-in/ 301
+/ja/suppliers/* /en/suppliers/:splat 301
+/ko/suppliers/* /en/suppliers/:splat 301
