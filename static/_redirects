@@ -2,6 +2,8 @@
 # the only 404 landing paths that still carried session hits (aroma yws-182 = 3, badge-ywb003/007 = 2
 # each, wandladegerät / caricabatterie / chargeur / luchtaire = 1-2 each, ja/ko /suppliers/* = 1 each).
 # Every target was re-verified HTTP 200; /ja|ko/suppliers/ itself is 404, so the wildcards shadow nothing.
+/en/en/products/aroma-diffuser-yws-178/ /en/products/aroma-diffuser-yws-178/ 301
+/en/en/products/aroma-diffuser-yws-178 /en/products/aroma-diffuser-yws-178/ 301
 /en/en/products/aroma-diffuser-yws-182/ /en/products/aroma-diffuser-yws-182/ 301
 /en/en/products/aroma-diffuser-yws-182 /en/products/aroma-diffuser-yws-182/ 301
 /en/products/badge-ywb003/ /en/products/custom-metal-badge-ywb-003/ 301
